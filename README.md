@@ -1,6 +1,6 @@
 # Atividade: Estruturas em TypeScript
 
-Aluno(a): Victor Hugo
+Aluno(a): Victor Hugo Brilhante Bezerra
 Disciplina: Programação Web
 
 ## Exercícios
